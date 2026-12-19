@@ -3,7 +3,7 @@
   "original_id": "biomesoplenty:pink_daffodil",
   "suspicious_stew_effects": [
     {
-      "id": "minecraft:insivibility",
+      "id": "minecraft:invisibility",
       "duration": 60
     }
   ]

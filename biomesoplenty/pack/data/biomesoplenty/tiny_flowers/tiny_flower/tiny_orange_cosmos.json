@@ -3,7 +3,7 @@
   "original_id": "biomesoplenty:orange_cosmos",
   "suspicious_stew_effects": [
     {
-      "id": "minecraft:absorbtion",
+      "id": "minecraft:absorption",
       "duration": 60
     }
   ]
