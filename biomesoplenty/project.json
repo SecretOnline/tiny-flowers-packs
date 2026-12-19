@@ -2,5 +2,9 @@
   "name": "Tiny Flowers for Biomes O' Plenty",
   "modrinth-id": "",
   "curseforge-id": 0,
-  "discord-color": "#4a84b1"
+  "discord-color": "#4a84b1",
+  "test-mods": [
+    "tiny-flowers",
+    "biomes-o-plenty"
+  ]
 }

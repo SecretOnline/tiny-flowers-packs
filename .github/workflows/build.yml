@@ -18,6 +18,7 @@ jobs:
       contents: read
     outputs:
       projects: ${{ steps.list.outputs.projects }}
+      tests: ${{ steps.tests.outputs.tests }}
     steps:
       - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
@@ -39,6 +40,42 @@ jobs:
           )
           echo "projects=${projects}" >> "$GITHUB_OUTPUT"
 
+      - name: List tests
+        id: tests
+        env:
+          USER_AGENT: ${{ github.repository }} (GitHub Actions)
+        run: |
+          modrinth() { curl -sSfL -A "$USER_AGENT" "https://api.modrinth.com/v2/$1"; }
+
+          release_versions=$(modrinth tag/game_version | jq -c '[.[] | select(.version_type == "release") | .version]')
+          manifest=$(curl -sSfL https://piston-meta.mojang.com/mc/game/version_manifest_v2.json)
+
+          tests_file=$(mktemp)
+          for project_json in */project.json; do
+            directory=$(dirname "$project_json")
+            id=$(jq -r '.id' "${directory}/pack/fabric.mod.json")
+            for loader in fabric neoforge; do
+              common=$release_versions
+              for mod in $(jq -r '."test-mods"[]' "$project_json"); do
+                supported=$(modrinth "project/${mod}/version?loaders=%5B%22${loader}%22%5D" | jq -c '[.[].game_versions[]] | unique')
+                common=$(jq -nc --argjson a "$common" --argjson b "$supported" '$a - ($a - $b)')
+              done
+              minecraft_version=$(jq -r '.[0] // empty' <<< "$common")
+              if [ -z "$minecraft_version" ]; then
+                echo "::notice::Skipping ${directory} on ${loader}: no Minecraft version supported by all test mods"
+                continue
+              fi
+              version_url=$(jq -r --arg v "$minecraft_version" '.versions[] | select(.id == $v) | .url' <<< "$manifest")
+              java_version=$(curl -sSfL "$version_url" | jq -r '.javaVersion.majorVersion')
+              jq -nc --arg directory "$directory" --arg id "$id" --arg loader "$loader" \
+                --arg minecraft_version "$minecraft_version" --arg java_version "$java_version" \
+                --arg test_mods "$(jq -r '."test-mods"[]' "$project_json")" \
+                '{directory: $directory, id: $id, loader: $loader, "minecraft-version": $minecraft_version, "java-version": $java_version, "test-mods": $test_mods}' \
+                >> "$tests_file"
+            done
+          done
+          echo "tests=$(jq -sc . "$tests_file")" >> "$GITHUB_OUTPUT"
+
   build:
     name: Build ${{ matrix.project.directory }}
     needs: projects
@@ -48,9 +85,117 @@ jobs:
         project: ${{ fromJSON(needs.projects.outputs.projects) }}
     permissions:
       contents: read
-    uses: SecretOnline/minecraft-actions/.github/workflows/pack-build.yml@3501e80085f5ebc8ffc6803e54b027f2343a681c # v2.9.0
+    uses: SecretOnline/minecraft-actions/.github/workflows/pack-build.yml@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
     with:
       directory: ${{ matrix.project.directory }}
       check-pack: false
       file-name: ${{ matrix.project.id }}.jar
       artifact-name: ${{ matrix.project.id }}
+
+  test:
+    name: Test ${{ matrix.test.directory }} (${{ matrix.test.loader }}, ${{ matrix.test.minecraft-version }})
+    needs:
+      - projects
+      - build
+    if: needs.projects.outputs.tests != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        test: ${{ fromJSON(needs.projects.outputs.tests) }}
+    permissions:
+      contents: read
+    steps:
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install apt packages
+        run: sudo apt-get update && sudo apt-get install -y xvfb libgl1-mesa-dri mesa-utils imagemagick mesa-vulkan-drivers
+
+      - name: Setup Java ${{ matrix.test.java-version }}
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          java-version: ${{ matrix.test.java-version }}
+          distribution: zulu
+
+      - name: Setup server
+        uses: SecretOnline/minecraft-actions/setup-mc-server@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        with:
+          server-directory: server
+          minecraft-version: ${{ matrix.test.minecraft-version }}
+          loader: ${{ matrix.test.loader }}
+          accept-eula: true
+
+      - name: Setup client
+        uses: SecretOnline/minecraft-actions/setup-mc-client@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        with:
+          client-directory: client
+          minecraft-version: ${{ matrix.test.minecraft-version }}
+          loader: ${{ matrix.test.loader }}
+
+      - name: Download pack
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ matrix.test.id }}
+          path: mods
+
+      - name: Install test mods
+        uses: SecretOnline/minecraft-actions/install-modrinth-mods@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        with:
+          mods: ${{ matrix.test.test-mods }}
+          minecraft-version: ${{ matrix.test.minecraft-version }}
+          loader: ${{ matrix.test.loader }}
+          allow-pre-release: "true"
+          directories: |
+            server/mods
+            client/mods
+
+      - name: Install pack
+        run: |
+          cp mods/*.jar server/mods/
+          cp mods/*.jar client/mods/
+
+      - name: Run server
+        uses: SecretOnline/minecraft-actions/run-mc-server@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        with:
+          server-directory: server
+          log-file: server/server.log
+
+      - name: Run client
+        id: run-client
+        uses: SecretOnline/minecraft-actions/run-mc-client@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        with:
+          client-directory: client
+          log-file: client/client.log
+          width: 854
+          height: 480
+          server-address: localhost:25565
+
+      - name: Wait for client to fully join
+        run: sleep 10
+
+      - name: Screenshot client
+        uses: SecretOnline/minecraft-actions/screenshot-mc-client@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        with:
+          display: ${{ steps.run-client.outputs.display }}
+          xauthority: ${{ steps.run-client.outputs.xauthority }}
+          artifact-name: client-screenshot-${{ matrix.test.directory }}-${{ matrix.test.loader }}-${{ matrix.test.minecraft-version }}
+          add-job-summary: "true"
+
+      - name: Upload logs
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ !cancelled() }}
+        with:
+          name: test-logs-${{ matrix.test.directory }}-${{ matrix.test.loader }}-${{ matrix.test.minecraft-version }}
+          path: |
+            client/client.log
+            client/logs/*
+            server/server.log
+            server/logs/*
+          retention-days: 7

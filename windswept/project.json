@@ -2,5 +2,9 @@
   "name": "Tiny Flowers for Windswept",
   "modrinth-id": "",
   "curseforge-id": 0,
-  "discord-color": "#b86b75"
+  "discord-color": "#b86b75",
+  "test-mods": [
+    "tiny-flowers",
+    "windswept"
+  ]
 }
