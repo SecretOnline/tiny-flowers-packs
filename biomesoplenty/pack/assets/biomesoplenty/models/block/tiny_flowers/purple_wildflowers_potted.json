@@ -1,0 +1,8 @@
+{
+  "parent": "tiny_flowers:block/garden_potted",
+  "textures": {
+    "flowerbed": "biomesoplenty:block/purple_wildflowers",
+    "stem": "biomesoplenty:block/purple_wildflowers_stem",
+    "particle": "biomesoplenty:block/purple_wildflowers"
+  }
+}

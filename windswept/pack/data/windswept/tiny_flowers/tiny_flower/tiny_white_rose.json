@@ -1,0 +1,10 @@
+{
+  "id": "windswept:tiny_white_rose",
+  "original_id": "windswept:white_rose",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:wither",
+      "duration": 60
+    }
+  ]
+}

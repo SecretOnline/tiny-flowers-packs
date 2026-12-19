@@ -1,0 +1,14 @@
+{
+  "id": "biomesoplenty:tiny_wilted_lily",
+  "original_id": "biomesoplenty:wilted_lily",
+  "can_survive_on": [
+    "#tiny_flowers:supports_vegetation",
+    "biomesoplenty:dried_salt"
+  ],
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:unluck",
+      "duration": 60
+    }
+  ]
+}

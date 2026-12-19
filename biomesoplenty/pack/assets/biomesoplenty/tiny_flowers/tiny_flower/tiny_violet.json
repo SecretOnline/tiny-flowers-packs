@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_violet",
+  "item_model": "biomesoplenty:item/tiny_violet",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_violet_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_violet_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_violet_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_violet_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_violet_potted"
+}

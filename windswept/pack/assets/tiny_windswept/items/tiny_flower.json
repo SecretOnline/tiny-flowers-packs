@@ -1,0 +1,110 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_red_rose"
+        },
+        "when": "windswept:tiny_red_rose"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_blue_rose"
+        },
+        "when": "windswept:tiny_blue_rose"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_white_rose"
+        },
+        "when": "windswept:tiny_white_rose"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_yellow_rose"
+        },
+        "when": "windswept:tiny_yellow_rose"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_foxglove"
+        },
+        "when": "windswept:tiny_foxglove"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_bluebells"
+        },
+        "when": "windswept:tiny_bluebells"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_nightshade"
+        },
+        "when": "windswept:tiny_nightshade"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_snowdrop"
+        },
+        "when": "windswept:tiny_snowdrop"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_wild_ginger"
+        },
+        "when": "windswept:tiny_wild_ginger"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_lavender"
+        },
+        "when": "windswept:tiny_lavender"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_mimosa"
+        },
+        "when": "windswept:tiny_mimosa"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_brittlebush"
+        },
+        "when": "windswept:tiny_brittlebush"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_verbena"
+        },
+        "when": "windswept:tiny_verbena"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "windswept:item/tiny_larkspur"
+        },
+        "when": "windswept:tiny_larkspur"
+      }
+    ],
+    "property": "tiny_flowers:tiny_flower",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tiny_flowers:item/tiny_garden"
+    }
+  }
+}

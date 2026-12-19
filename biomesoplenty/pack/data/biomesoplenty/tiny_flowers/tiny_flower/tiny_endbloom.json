@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_endbloom",
+  "original_id": "biomesoplenty:endbloom",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:water_breathing",
+      "duration": 60
+    }
+  ]
+}

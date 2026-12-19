@@ -1,0 +1,9 @@
+{
+  "id": "windswept:tiny_wild_ginger",
+  "item_model": "windswept:item/tiny_wild_ginger",
+  "model1": "windswept:block/tiny_flowers/tiny_wild_ginger_1",
+  "model2": "windswept:block/tiny_flowers/tiny_wild_ginger_2",
+  "model3": "windswept:block/tiny_flowers/tiny_wild_ginger_3",
+  "model4": "windswept:block/tiny_flowers/tiny_wild_ginger_4",
+  "model_potted": "windswept:block/tiny_flowers/tiny_wild_ginger_potted"
+}

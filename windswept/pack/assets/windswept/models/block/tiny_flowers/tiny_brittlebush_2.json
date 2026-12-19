@@ -1,0 +1,7 @@
+{
+  "parent": "tiny_flowers:block/garden_untinted_2",
+  "textures": {
+    "flowerbed": "windswept:block/tiny_brittlebush",
+    "stem": "windswept:block/tiny_brittlebush_stem"
+  }
+}

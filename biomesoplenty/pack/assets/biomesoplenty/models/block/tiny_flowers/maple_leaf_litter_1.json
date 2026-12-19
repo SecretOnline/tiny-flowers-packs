@@ -1,0 +1,7 @@
+{
+  "parent": "tiny_flowers:block/garden_leaf_litter_untinted_1",
+  "textures": {
+    "flowerbed": "biomesoplenty:block/maple_leaf_litter",
+    "particle": "biomesoplenty:block/maple_leaf_litter"
+  }
+}

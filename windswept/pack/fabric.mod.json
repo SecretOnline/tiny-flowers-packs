@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "tiny_windswept",
+  "version": "1.0.0",
+  "name": "Tiny Flowers for Windswept",
+  "description": "Adds Tiny Flowers support to the Windswept mod.",
+  "authors": [
+    "secret_online",
+    "Yapetto",
+    "roselotsofunderscores"
+  ],
+  "license": "MPL-2.0",
+  "icon": "assets/tiny_windswept/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [],
+    "main": []
+  },
+  "depends": {
+    "tiny_flowers": ">=2.0.0"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "tiny_flowers"
+    }
+  }
+}

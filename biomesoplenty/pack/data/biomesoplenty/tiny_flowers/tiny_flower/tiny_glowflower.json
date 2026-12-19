@@ -1,0 +1,17 @@
+{
+  "id": "biomesoplenty:tiny_glowflower",
+  "original_id": "biomesoplenty:glowflower",
+  "can_survive_on": [
+    "#tiny_flowers:supports_vegetation",
+    "minecraft:end_stone",
+    "biomesoplenty:algal_end_stone",
+    "biomesoplenty:unmapped_end_stone",
+    "biomesoplenty:null_end_stone"
+  ],
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:glowing",
+      "duration": 60
+    }
+  ]
+}

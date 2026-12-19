@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "tiny_biomesoplenty",
+  "version": "1.0.0",
+  "name": "Tiny Flowers for Biomes O' Plenty",
+  "description": "Adds Tiny Flowers support to the Biomes O' Plenty mod.",
+  "authors": [
+    "secret_online"
+  ],
+  "license": "MPL-2.0",
+  "icon": "assets/tiny_biomesoplenty/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [],
+    "main": []
+  },
+  "depends": {
+    "tiny_flowers": ">=2.1.0"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "tiny_flowers"
+    }
+  }
+}

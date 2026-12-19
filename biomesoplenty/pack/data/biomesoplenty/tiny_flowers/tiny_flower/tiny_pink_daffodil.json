@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_pink_daffodil",
+  "original_id": "biomesoplenty:pink_daffodil",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:insivibility",
+      "duration": 60
+    }
+  ]
+}

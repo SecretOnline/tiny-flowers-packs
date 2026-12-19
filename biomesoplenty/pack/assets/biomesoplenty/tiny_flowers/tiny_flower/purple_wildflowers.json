@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:purple_wildflowers",
+  "item_model": "biomesoplenty:item/purple_wildflowers",
+  "model1": "biomesoplenty:block/tiny_flowers/purple_wildflowers_1",
+  "model2": "biomesoplenty:block/tiny_flowers/purple_wildflowers_2",
+  "model3": "biomesoplenty:block/tiny_flowers/purple_wildflowers_3",
+  "model4": "biomesoplenty:block/tiny_flowers/purple_wildflowers_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/purple_wildflowers_potted"
+}

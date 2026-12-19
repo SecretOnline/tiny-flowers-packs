@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:white_petals",
+  "item_model": "biomesoplenty:item/white_petals",
+  "model1": "biomesoplenty:block/tiny_flowers/white_petals_1",
+  "model2": "biomesoplenty:block/tiny_flowers/white_petals_2",
+  "model3": "biomesoplenty:block/tiny_flowers/white_petals_3",
+  "model4": "biomesoplenty:block/tiny_flowers/white_petals_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/white_petals_potted"
+}

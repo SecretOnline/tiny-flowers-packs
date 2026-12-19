@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_marigold",
+  "item_model": "biomesoplenty:item/tiny_marigold",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_marigold_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_marigold_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_marigold_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_marigold_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_marigold_potted"
+}

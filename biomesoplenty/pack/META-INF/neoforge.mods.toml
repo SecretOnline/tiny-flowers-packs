@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0"
+[[mods]]
+modId = "tiny_biomesoplenty"
+version = "1.0.0"
+displayName = "Tiny Flowers for Biomes O' Plenty"
+logoFile="assets/tiny_biomesoplenty/icon.png"
+authors = "secret_online"
+description = '''Adds Tiny Flowers support to the Biomes O' Plenty mod.'''
+[[dependencies.tiny_biomesoplenty]]
+modId = "neoforge"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_biomesoplenty]]
+modId = "minecraft"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_biomesoplenty]]
+modId = "tiny_flowers"
+type="required"
+versionRange = "[2.1.0,)"

@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_pink_hibiscus",
+  "original_id": "biomesoplenty:pink_hibiscus",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:regeneration",
+      "duration": 60
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_endbloom",
+  "item_model": "biomesoplenty:item/tiny_endbloom",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_endbloom_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_endbloom_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_endbloom_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_endbloom_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_endbloom_potted"
+}

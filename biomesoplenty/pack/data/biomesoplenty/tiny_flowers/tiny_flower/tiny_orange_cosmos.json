@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_orange_cosmos",
+  "original_id": "biomesoplenty:orange_cosmos",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:absorbtion",
+      "duration": 60
+    }
+  ]
+}

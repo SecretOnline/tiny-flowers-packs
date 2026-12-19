@@ -1,0 +1,9 @@
+{
+  "id": "windswept:tiny_mimosa",
+  "item_model": "windswept:item/tiny_mimosa",
+  "model1": "windswept:block/tiny_flowers/tiny_mimosa_1",
+  "model2": "windswept:block/tiny_flowers/tiny_mimosa_2",
+  "model3": "windswept:block/tiny_flowers/tiny_mimosa_3",
+  "model4": "windswept:block/tiny_flowers/tiny_mimosa_4",
+  "model_potted": "windswept:block/tiny_flowers/tiny_mimosa_potted"
+}

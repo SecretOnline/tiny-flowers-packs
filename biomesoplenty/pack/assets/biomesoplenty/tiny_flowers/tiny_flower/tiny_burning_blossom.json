@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_burning_blossom",
+  "item_model": "biomesoplenty:item/tiny_burning_blossom",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_burning_blossom_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_burning_blossom_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_burning_blossom_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_burning_blossom_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_burning_blossom_potted"
+}

@@ -1,0 +1,103 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_origin_dandelion"
+        },
+        "when": "biomesoplenty:tiny_origin_dandelion"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_origin_rose"
+        },
+        "when": "biomesoplenty:tiny_origin_rose"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_marigold"
+        },
+        "when": "biomesoplenty:tiny_marigold"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_violet"
+        },
+        "when": "biomesoplenty:tiny_violet"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_lavender"
+        },
+        "when": "biomesoplenty:tiny_lavender"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_white_lavender"
+        },
+        "when": "biomesoplenty:tiny_white_lavender"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_orange_cosmos"
+        },
+        "when": "biomesoplenty:tiny_orange_cosmos"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_pink_daffodil"
+        },
+        "when": "biomesoplenty:tiny_pink_daffodil"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_pink_hibiscus"
+        },
+        "when": "biomesoplenty:tiny_pink_hibiscus"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_glowflower"
+        },
+        "when": "biomesoplenty:tiny_glowflower"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_wilted_lily"
+        },
+        "when": "biomesoplenty:tiny_wilted_lily"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_burning_blossom"
+        },
+        "when": "biomesoplenty:tiny_burning_blossom"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "biomesoplenty:item/tiny_endbloom"
+        },
+        "when": "biomesoplenty:tiny_endbloom"
+      }
+    ],
+    "property": "tiny_flowers:tiny_flower",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tiny_flowers:item/tiny_garden"
+    }
+  }
+}

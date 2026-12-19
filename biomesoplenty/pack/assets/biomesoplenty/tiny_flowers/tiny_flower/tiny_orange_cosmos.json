@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_orange_cosmos",
+  "item_model": "biomesoplenty:item/tiny_orange_cosmos",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_orange_cosmos_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_orange_cosmos_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_orange_cosmos_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_orange_cosmos_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_orange_cosmos_potted"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "windswept:tiny_nightshade",
+  "original_id": "windswept:nightshade",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:night_vision",
+      "duration": 60
+    }
+  ]
+}

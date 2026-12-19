@@ -1,0 +1,8 @@
+{
+  "parent": "tiny_flowers:block/garden_double_untinted_1",
+  "textures": {
+    "flowerbed": "windswept:block/tiny_verbena",
+    "flowerbed_upper": "windswept:block/tiny_verbena_upper",
+    "stem": "windswept:block/tiny_verbena_stem"
+  }
+}

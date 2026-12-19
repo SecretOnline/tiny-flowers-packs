@@ -1,0 +1,7 @@
+{
+  "parent": "tiny_flowers:block/garden_untinted_4",
+  "textures": {
+    "flowerbed": "biomesoplenty:block/tiny_origin_rose",
+    "stem": "biomesoplenty:block/tiny_origin_rose_stem"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_lavender",
+  "original_id": "biomesoplenty:lavender",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:health_boost",
+      "duration": 60
+    }
+  ]
+}

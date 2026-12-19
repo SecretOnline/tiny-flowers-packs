@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_origin_rose",
+  "original_id": "biomesoplenty:origin_rose",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:slowness",
+      "duration": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_origin_dandelion",
+  "original_id": "biomesoplenty:origin_dandelion",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:slowness",
+      "duration": 60
+    }
+  ]
+}

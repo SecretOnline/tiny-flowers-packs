@@ -1,0 +1,9 @@
+{
+  "id": "windswept:tiny_larkspur",
+  "item_model": "windswept:item/tiny_larkspur",
+  "model1": "windswept:block/tiny_flowers/tiny_larkspur_1",
+  "model2": "windswept:block/tiny_flowers/tiny_larkspur_2",
+  "model3": "windswept:block/tiny_flowers/tiny_larkspur_3",
+  "model4": "windswept:block/tiny_flowers/tiny_larkspur_4",
+  "model_potted": "windswept:block/tiny_flowers/tiny_larkspur_potted"
+}

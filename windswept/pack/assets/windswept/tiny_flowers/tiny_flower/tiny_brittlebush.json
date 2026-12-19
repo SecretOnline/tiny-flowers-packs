@@ -1,0 +1,9 @@
+{
+  "id": "windswept:tiny_brittlebush",
+  "item_model": "windswept:item/tiny_brittlebush",
+  "model1": "windswept:block/tiny_flowers/tiny_brittlebush_1",
+  "model2": "windswept:block/tiny_flowers/tiny_brittlebush_2",
+  "model3": "windswept:block/tiny_flowers/tiny_brittlebush_3",
+  "model4": "windswept:block/tiny_flowers/tiny_brittlebush_4",
+  "model_potted": "windswept:block/tiny_flowers/tiny_brittlebush_potted"
+}

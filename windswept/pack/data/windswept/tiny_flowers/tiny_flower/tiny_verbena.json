@@ -1,0 +1,14 @@
+{
+  "id": "windswept:tiny_verbena",
+  "original_id": "windswept:verbena",
+  "can_survive_on": [
+    "#tiny_flowers:supports_vegetation",
+    "#minecraft:dead_bush_may_place_on"
+  ],
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:fire_resistance",
+      "duration": 60
+    }
+  ]
+}

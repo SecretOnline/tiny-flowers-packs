@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_violet",
+  "original_id": "biomesoplenty:violet",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:nausea",
+      "duration": 60
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "windswept:tiny_blue_rose",
+  "item_model": "windswept:item/tiny_blue_rose",
+  "model1": "windswept:block/tiny_flowers/tiny_blue_rose_1",
+  "model2": "windswept:block/tiny_flowers/tiny_blue_rose_2",
+  "model3": "windswept:block/tiny_flowers/tiny_blue_rose_3",
+  "model4": "windswept:block/tiny_flowers/tiny_blue_rose_4",
+  "model_potted": "windswept:block/tiny_flowers/tiny_blue_rose_potted"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "windswept:tiny_lavender",
+  "item_model": "windswept:item/tiny_lavender",
+  "model1": "windswept:block/tiny_flowers/tiny_lavender_1",
+  "model2": "windswept:block/tiny_flowers/tiny_lavender_2",
+  "model3": "windswept:block/tiny_flowers/tiny_lavender_3",
+  "model4": "windswept:block/tiny_flowers/tiny_lavender_4",
+  "model_potted": "windswept:block/tiny_flowers/tiny_lavender_potted"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "windswept:tiny_nightshade",
+  "item_model": "windswept:item/tiny_nightshade",
+  "model1": "windswept:block/tiny_flowers/tiny_nightshade_1",
+  "model2": "windswept:block/tiny_flowers/tiny_nightshade_2",
+  "model3": "windswept:block/tiny_flowers/tiny_nightshade_3",
+  "model4": "windswept:block/tiny_flowers/tiny_nightshade_4",
+  "model_potted": "windswept:block/tiny_flowers/tiny_nightshade_potted"
+}

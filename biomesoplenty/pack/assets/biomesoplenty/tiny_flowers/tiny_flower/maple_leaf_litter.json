@@ -1,0 +1,8 @@
+{
+  "id": "biomesoplenty:maple_leaf_litter",
+  "item_model": "biomesoplenty:item/maple_leaf_litter",
+  "model1": "biomesoplenty:block/tiny_flowers/maple_leaf_litter_1",
+  "model2": "biomesoplenty:block/tiny_flowers/maple_leaf_litter_2",
+  "model3": "biomesoplenty:block/tiny_flowers/maple_leaf_litter_3",
+  "model4": "biomesoplenty:block/tiny_flowers/maple_leaf_litter_4"
+}

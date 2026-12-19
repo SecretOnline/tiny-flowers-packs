@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_white_lavender",
+  "item_model": "biomesoplenty:item/tiny_white_lavender",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_white_lavender_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_white_lavender_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_white_lavender_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_white_lavender_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_white_lavender_potted"
+}

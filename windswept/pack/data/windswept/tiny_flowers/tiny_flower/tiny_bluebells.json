@@ -1,0 +1,10 @@
+{
+  "id": "windswept:tiny_bluebells",
+  "original_id": "windswept:bluebells",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:slow_falling",
+      "duration": 60
+    }
+  ]
+}

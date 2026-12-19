@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_glowflower",
+  "item_model": "biomesoplenty:item/tiny_glowflower",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_glowflower_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_glowflower_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_glowflower_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_glowflower_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_glowflower_potted"
+}

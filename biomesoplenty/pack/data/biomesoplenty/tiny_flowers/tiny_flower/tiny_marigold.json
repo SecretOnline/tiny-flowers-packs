@@ -1,0 +1,10 @@
+{
+  "id": "biomesoplenty:tiny_marigold",
+  "original_id": "biomesoplenty:marigold",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:speed",
+      "duration": 60
+    }
+  ]
+}

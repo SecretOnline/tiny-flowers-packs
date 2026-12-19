@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_wilted_lily",
+  "item_model": "biomesoplenty:item/tiny_wilted_lily",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_wilted_lily_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_wilted_lily_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_wilted_lily_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_wilted_lily_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_wilted_lily_potted"
+}

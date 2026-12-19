@@ -1,0 +1,18 @@
+{
+  "id": "biomesoplenty:tiny_burning_blossom",
+  "original_id": "biomesoplenty:burning_blossom",
+  "can_survive_on": [
+    "#tiny_flowers:supports_vegetation",
+    "minecraft:netherrack",
+    "minecraft:soul_sand",
+    "minecraft:soul_soil",
+    "minecraft:crimson_nylium",
+    "minecraft:warped_nylium"
+  ],
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:fire_resistance",
+      "duration": 60
+    }
+  ]
+}

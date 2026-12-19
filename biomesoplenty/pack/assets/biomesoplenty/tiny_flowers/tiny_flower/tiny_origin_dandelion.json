@@ -1,0 +1,9 @@
+{
+  "id": "biomesoplenty:tiny_origin_dandelion",
+  "item_model": "biomesoplenty:item/tiny_origin_dandelion",
+  "model1": "biomesoplenty:block/tiny_flowers/tiny_origin_dandelion_1",
+  "model2": "biomesoplenty:block/tiny_flowers/tiny_origin_dandelion_2",
+  "model3": "biomesoplenty:block/tiny_flowers/tiny_origin_dandelion_3",
+  "model4": "biomesoplenty:block/tiny_flowers/tiny_origin_dandelion_4",
+  "model_potted": "biomesoplenty:block/tiny_flowers/tiny_origin_dandelion_potted"
+}
