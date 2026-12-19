@@ -1,0 +1,70 @@
+name: Release
+run-name: Release ${{ inputs.project }} (${{ inputs.version }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project to release
+        required: true
+        type: choice
+        options:
+          - biomesoplenty
+          - windswept
+      is-release:
+        description: Publish release
+        required: true
+        type: boolean
+      version:
+        description: Mod version (e.g. 1.0.0)
+        required: true
+        type: string
+      game-versions:
+        description: Minecraft versions or ranges (e.g. [26.1,26.4] or [26.1,))
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  project:
+    name: Read mod ID
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      id: ${{ steps.id.outputs.id }}
+    steps:
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Read mod ID
+        id: id
+        env:
+          PROJECT: ${{ inputs.project }}
+        run: echo "id=$(jq -r '.id' "${PROJECT}/pack/fabric.mod.json")" >> "$GITHUB_OUTPUT"
+
+  release:
+    needs: project
+    permissions:
+      contents: write
+    uses: SecretOnline/minecraft-actions/.github/workflows/pack-release.yml@3501e80085f5ebc8ffc6803e54b027f2343a681c # v2.9.0
+    with:
+      directory: ${{ inputs.project }}
+      tag-prefix: ${{ inputs.project }}-
+      check-pack: false
+      file-name: ${{ needs.project.outputs.id }}_${{ inputs.version }}.jar
+      loaders: fabric neoforge
+      version: ${{ inputs.version }}
+      game-versions: ${{ inputs.game-versions }}
+      is-release: ${{ inputs.is-release }}
+    secrets:
+      MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+      CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}

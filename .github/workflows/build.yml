@@ -1,0 +1,56 @@
+name: Build
+
+on:
+  push:
+    branches:
+      - "*"
+  pull_request:
+    branches:
+      - "main"
+
+permissions: {}
+
+jobs:
+  projects:
+    name: List projects
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      projects: ${{ steps.list.outputs.projects }}
+    steps:
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: List projects
+        id: list
+        run: |
+          projects=$(
+            for project_json in */project.json; do
+              directory=$(dirname "$project_json")
+              jq -c --arg directory "$directory" '{directory: $directory, id: .id}' "${directory}/pack/fabric.mod.json"
+            done | jq -sc .
+          )
+          echo "projects=${projects}" >> "$GITHUB_OUTPUT"
+
+  build:
+    name: Build ${{ matrix.project.directory }}
+    needs: projects
+    strategy:
+      fail-fast: false
+      matrix:
+        project: ${{ fromJSON(needs.projects.outputs.projects) }}
+    permissions:
+      contents: read
+    uses: SecretOnline/minecraft-actions/.github/workflows/pack-build.yml@3501e80085f5ebc8ffc6803e54b027f2343a681c # v2.9.0
+    with:
+      directory: ${{ matrix.project.directory }}
+      check-pack: false
+      file-name: ${{ matrix.project.id }}.jar
+      artifact-name: ${{ matrix.project.id }}

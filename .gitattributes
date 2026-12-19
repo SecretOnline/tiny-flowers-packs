@@ -1,0 +1,6 @@
+* text eol=lf
+*.png binary
+*.jar binary
+*.zip binary
+*.pdn binary
+*.afdesign binary
