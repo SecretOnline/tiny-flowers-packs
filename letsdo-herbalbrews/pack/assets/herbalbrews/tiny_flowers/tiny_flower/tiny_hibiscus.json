@@ -1,0 +1,9 @@
+{
+  "id": "herbalbrews:tiny_hibiscus",
+  "item_model": "herbalbrews:item/tiny_hibiscus",
+  "model1": "herbalbrews:block/tiny_flowers/tiny_hibiscus_1",
+  "model2": "herbalbrews:block/tiny_flowers/tiny_hibiscus_2",
+  "model3": "herbalbrews:block/tiny_flowers/tiny_hibiscus_3",
+  "model4": "herbalbrews:block/tiny_flowers/tiny_hibiscus_4",
+  "model_potted": "herbalbrews:block/tiny_flowers/tiny_hibiscus_potted"
+}

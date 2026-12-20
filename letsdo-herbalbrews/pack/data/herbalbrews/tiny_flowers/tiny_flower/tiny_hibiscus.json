@@ -1,0 +1,10 @@
+{
+  "id": "herbalbrews:tiny_hibiscus",
+  "original_id": "herbalbrews:hibiscus",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

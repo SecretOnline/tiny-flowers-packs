@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0"
+[[mods]]
+modId = "tiny_herbalbrews"
+version = "1.0.0"
+displayName = "Tiny Flowers for [Let's Do] HerbalBrews"
+logoFile="assets/tiny_herbalbrews/icon.png"
+authors = ""
+description = '''Adds Tiny Flowers support to the [Let's Do] HerbalBrews mod.'''
+[[dependencies.tiny_herbalbrews]]
+modId = "neoforge"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_herbalbrews]]
+modId = "minecraft"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_herbalbrews]]
+modId = "tiny_flowers"
+type="required"
+versionRange = "[2.0.0,)"

@@ -1,0 +1,10 @@
+{
+  "id": "herbalbrews:tiny_lavender",
+  "original_id": "herbalbrews:lavender",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

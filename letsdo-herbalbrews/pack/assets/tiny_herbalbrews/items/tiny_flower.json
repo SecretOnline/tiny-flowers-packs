@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "herbalbrews:item/tiny_lavender"
+        },
+        "when": "herbalbrews:tiny_lavender"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "herbalbrews:item/tiny_hibiscus"
+        },
+        "when": "herbalbrews:tiny_hibiscus"
+      }
+    ],
+    "property": "tiny_flowers:tiny_flower",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tiny_flowers:item/tiny_garden"
+    }
+  }
+}

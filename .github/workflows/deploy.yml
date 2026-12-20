@@ -11,6 +11,7 @@ on:
         options:
           - biomesoplenty
           - letsdo-meadow
+          - letsdo-herbalbrews
           - windswept
       is-release:
         description: Publish release

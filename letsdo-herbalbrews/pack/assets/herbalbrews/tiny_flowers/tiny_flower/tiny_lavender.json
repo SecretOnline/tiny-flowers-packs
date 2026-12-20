@@ -1,0 +1,9 @@
+{
+  "id": "herbalbrews:tiny_lavender",
+  "item_model": "herbalbrews:item/tiny_lavender",
+  "model1": "herbalbrews:block/tiny_flowers/tiny_lavender_1",
+  "model2": "herbalbrews:block/tiny_flowers/tiny_lavender_2",
+  "model3": "herbalbrews:block/tiny_flowers/tiny_lavender_3",
+  "model4": "herbalbrews:block/tiny_flowers/tiny_lavender_4",
+  "model_potted": "herbalbrews:block/tiny_flowers/tiny_lavender_potted"
+}
