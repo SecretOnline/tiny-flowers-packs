@@ -5,6 +5,8 @@
   "discord-color": "#6c9347",
   "test-mods": [
     "tiny-flowers",
-    "lets-do-herbalbrews"
+    "lets-do-herbalbrews",
+    "lets-do-foundation",
+    "cloth-config"
   ]
 }
