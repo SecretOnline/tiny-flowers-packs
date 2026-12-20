@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_bottlebrushes",
+  "item_model": "bloomingnature:item/tiny_bottlebrushes",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_bottlebrushes_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_bottlebrushes_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_bottlebrushes_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_bottlebrushes_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_bottlebrushes_potted"
+}

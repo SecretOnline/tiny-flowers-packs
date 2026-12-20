@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_anemone",
+  "original_id": "bloomingnature:anemone",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

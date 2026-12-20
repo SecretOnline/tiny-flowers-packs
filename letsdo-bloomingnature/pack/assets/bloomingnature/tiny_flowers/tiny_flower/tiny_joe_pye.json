@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_joe_pye",
+  "item_model": "bloomingnature:item/tiny_joe_pye",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_joe_pye_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_joe_pye_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_joe_pye_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_joe_pye_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_joe_pye_potted"
+}

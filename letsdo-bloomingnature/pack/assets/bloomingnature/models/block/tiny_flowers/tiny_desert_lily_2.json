@@ -1,0 +1,7 @@
+{
+  "parent": "tiny_flowers:block/garden_untinted_2",
+  "textures": {
+    "flowerbed": "bloomingnature:block/tiny_desert_lily",
+    "stem": "bloomingnature:block/tiny_desert_lily_stem"
+  }
+}

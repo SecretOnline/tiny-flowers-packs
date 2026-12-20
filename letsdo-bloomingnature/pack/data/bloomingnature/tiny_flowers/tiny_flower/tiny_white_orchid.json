@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_white_orchid",
+  "original_id": "bloomingnature:white_orchid",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

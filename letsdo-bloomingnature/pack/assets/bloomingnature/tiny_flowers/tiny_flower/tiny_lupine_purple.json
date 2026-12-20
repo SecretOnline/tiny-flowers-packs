@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_lupine_purple",
+  "item_model": "bloomingnature:item/tiny_lupine_purple",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_lupine_purple_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_lupine_purple_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_lupine_purple_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_lupine_purple_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_lupine_purple_potted"
+}

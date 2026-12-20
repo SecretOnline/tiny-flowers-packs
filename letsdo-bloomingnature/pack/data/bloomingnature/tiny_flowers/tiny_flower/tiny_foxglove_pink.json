@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_foxglove_pink",
+  "original_id": "bloomingnature:foxglove_pink",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

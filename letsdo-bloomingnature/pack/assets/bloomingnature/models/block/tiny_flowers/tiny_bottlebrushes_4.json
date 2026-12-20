@@ -1,0 +1,6 @@
+{
+  "parent": "tiny_flowers:block/garden_4",
+  "textures": {
+    "flowerbed": "bloomingnature:block/tiny_bottlebrushes"
+  }
+}

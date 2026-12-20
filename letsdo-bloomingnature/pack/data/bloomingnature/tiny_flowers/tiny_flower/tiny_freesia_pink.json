@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_freesia_pink",
+  "original_id": "bloomingnature:freesia_pink",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

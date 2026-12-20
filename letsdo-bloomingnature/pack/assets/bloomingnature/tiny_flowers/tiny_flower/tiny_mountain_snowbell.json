@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_mountain_snowbell",
+  "item_model": "bloomingnature:item/tiny_mountain_snowbell",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_mountain_snowbell_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_mountain_snowbell_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_mountain_snowbell_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_mountain_snowbell_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_mountain_snowbell_potted"
+}

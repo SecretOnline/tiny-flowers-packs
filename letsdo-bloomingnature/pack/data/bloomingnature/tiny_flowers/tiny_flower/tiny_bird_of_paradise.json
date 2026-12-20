@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_bird_of_paradise",
+  "original_id": "bloomingnature:bird_of_paradise",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

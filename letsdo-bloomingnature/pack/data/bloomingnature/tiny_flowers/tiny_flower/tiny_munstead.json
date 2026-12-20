@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_munstead",
+  "original_id": "bloomingnature:munstead",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

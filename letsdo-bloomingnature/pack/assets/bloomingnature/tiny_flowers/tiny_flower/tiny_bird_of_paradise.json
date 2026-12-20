@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_bird_of_paradise",
+  "item_model": "bloomingnature:item/tiny_bird_of_paradise",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_bird_of_paradise_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_bird_of_paradise_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_bird_of_paradise_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_bird_of_paradise_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_bird_of_paradise_potted"
+}

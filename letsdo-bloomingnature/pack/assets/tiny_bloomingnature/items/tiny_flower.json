@@ -1,0 +1,194 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_white_orchid"
+        },
+        "when": "bloomingnature:tiny_white_orchid"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_bird_of_paradise"
+        },
+        "when": "bloomingnature:tiny_bird_of_paradise"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_mountain_laurel"
+        },
+        "when": "bloomingnature:tiny_mountain_laurel"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_mountain_snowbell"
+        },
+        "when": "bloomingnature:tiny_mountain_snowbell"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_hyssop"
+        },
+        "when": "bloomingnature:tiny_hyssop"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_joe_pye"
+        },
+        "when": "bloomingnature:tiny_joe_pye"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_daphne"
+        },
+        "when": "bloomingnature:tiny_daphne"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_bottlebrushes"
+        },
+        "when": "bloomingnature:tiny_bottlebrushes"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_bluebell"
+        },
+        "when": "bloomingnature:tiny_bluebell"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_begonie"
+        },
+        "when": "bloomingnature:tiny_begonie"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_golden_rod"
+        },
+        "when": "bloomingnature:tiny_golden_rod"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_goatsbeard"
+        },
+        "when": "bloomingnature:tiny_goatsbeard"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_genisteae"
+        },
+        "when": "bloomingnature:tiny_genisteae"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_foxglove_white"
+        },
+        "when": "bloomingnature:tiny_foxglove_white"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_foxglove_pink"
+        },
+        "when": "bloomingnature:tiny_foxglove_pink"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_freesia_yellow"
+        },
+        "when": "bloomingnature:tiny_freesia_yellow"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_freesia_pink"
+        },
+        "when": "bloomingnature:tiny_freesia_pink"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_lupine_blue"
+        },
+        "when": "bloomingnature:tiny_lupine_blue"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_lupine_purple"
+        },
+        "when": "bloomingnature:tiny_lupine_purple"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_forsythia"
+        },
+        "when": "bloomingnature:tiny_forsythia"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_gladiolus"
+        },
+        "when": "bloomingnature:tiny_gladiolus"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_anemone"
+        },
+        "when": "bloomingnature:tiny_anemone"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_munstead"
+        },
+        "when": "bloomingnature:tiny_munstead"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_amaryllis"
+        },
+        "when": "bloomingnature:tiny_amaryllis"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_myosotis"
+        },
+        "when": "bloomingnature:tiny_myosotis"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "bloomingnature:item/tiny_desert_lily"
+        },
+        "when": "bloomingnature:tiny_desert_lily"
+      }
+    ],
+    "property": "tiny_flowers:tiny_flower",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tiny_flowers:item/tiny_garden"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_lupine_purple",
+  "original_id": "bloomingnature:lupine_purple",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

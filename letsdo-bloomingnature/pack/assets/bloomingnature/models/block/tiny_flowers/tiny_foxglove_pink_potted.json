@@ -1,0 +1,7 @@
+{
+  "parent": "tiny_flowers:block/garden_double_potted",
+  "textures": {
+    "flowerbed": "bloomingnature:block/tiny_foxglove_pink",
+    "flowerbed_upper": "bloomingnature:block/tiny_foxglove_pink_upper"
+  }
+}

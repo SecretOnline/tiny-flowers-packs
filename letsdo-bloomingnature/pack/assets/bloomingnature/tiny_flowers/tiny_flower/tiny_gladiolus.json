@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_gladiolus",
+  "item_model": "bloomingnature:item/tiny_gladiolus",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_gladiolus_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_gladiolus_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_gladiolus_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_gladiolus_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_gladiolus_potted"
+}

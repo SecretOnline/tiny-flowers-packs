@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_freesia_pink",
+  "item_model": "bloomingnature:item/tiny_freesia_pink",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_freesia_pink_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_freesia_pink_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_freesia_pink_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_freesia_pink_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_freesia_pink_potted"
+}

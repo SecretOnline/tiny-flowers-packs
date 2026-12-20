@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_mountain_laurel",
+  "item_model": "bloomingnature:item/tiny_mountain_laurel",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_mountain_laurel_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_mountain_laurel_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_mountain_laurel_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_mountain_laurel_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_mountain_laurel_potted"
+}

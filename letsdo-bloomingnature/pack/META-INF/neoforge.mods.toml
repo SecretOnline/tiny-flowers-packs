@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0"
+[[mods]]
+modId = "tiny_bloomingnature"
+version = "1.0.0"
+displayName = "Tiny Flowers for [Let's Do] BloomingNature"
+logoFile="assets/tiny_bloomingnature/icon.png"
+authors = "secret_online"
+description = '''Adds Tiny Flowers support to the [Let's Do] BloomingNature mod.'''
+[[dependencies.tiny_bloomingnature]]
+modId = "neoforge"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_bloomingnature]]
+modId = "minecraft"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_bloomingnature]]
+modId = "tiny_flowers"
+type="required"
+versionRange = "[2.1.0,)"

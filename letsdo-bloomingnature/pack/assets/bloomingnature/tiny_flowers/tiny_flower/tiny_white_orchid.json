@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_white_orchid",
+  "item_model": "bloomingnature:item/tiny_white_orchid",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_white_orchid_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_white_orchid_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_white_orchid_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_white_orchid_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_white_orchid_potted"
+}

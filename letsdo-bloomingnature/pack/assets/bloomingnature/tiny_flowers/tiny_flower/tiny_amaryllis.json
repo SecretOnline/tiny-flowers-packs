@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_amaryllis",
+  "item_model": "bloomingnature:item/tiny_amaryllis",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_amaryllis_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_amaryllis_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_amaryllis_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_amaryllis_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_amaryllis_potted"
+}

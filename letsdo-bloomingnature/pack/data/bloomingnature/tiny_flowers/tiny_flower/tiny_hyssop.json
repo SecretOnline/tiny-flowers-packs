@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_hyssop",
+  "original_id": "bloomingnature:hyssop",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

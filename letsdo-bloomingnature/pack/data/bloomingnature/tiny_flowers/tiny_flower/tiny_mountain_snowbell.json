@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_mountain_snowbell",
+  "original_id": "bloomingnature:mountain_snowbell",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

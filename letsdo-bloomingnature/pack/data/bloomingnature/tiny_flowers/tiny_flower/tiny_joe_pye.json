@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_joe_pye",
+  "original_id": "bloomingnature:joe_pye",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

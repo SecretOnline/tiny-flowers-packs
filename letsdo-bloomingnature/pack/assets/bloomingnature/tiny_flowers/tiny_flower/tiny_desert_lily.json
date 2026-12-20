@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_desert_lily",
+  "item_model": "bloomingnature:item/tiny_desert_lily",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_desert_lily_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_desert_lily_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_desert_lily_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_desert_lily_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_desert_lily_potted"
+}

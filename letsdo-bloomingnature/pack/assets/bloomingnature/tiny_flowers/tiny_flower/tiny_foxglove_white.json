@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_foxglove_white",
+  "item_model": "bloomingnature:item/tiny_foxglove_white",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_foxglove_white_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_foxglove_white_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_foxglove_white_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_foxglove_white_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_foxglove_white_potted"
+}

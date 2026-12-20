@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_daphne",
+  "item_model": "bloomingnature:item/tiny_daphne",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_daphne_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_daphne_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_daphne_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_daphne_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_daphne_potted"
+}

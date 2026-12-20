@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_mountain_laurel",
+  "original_id": "bloomingnature:mountain_laurel",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

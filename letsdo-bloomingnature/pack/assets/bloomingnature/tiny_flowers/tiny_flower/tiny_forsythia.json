@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_forsythia",
+  "item_model": "bloomingnature:item/tiny_forsythia",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_forsythia_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_forsythia_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_forsythia_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_forsythia_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_forsythia_potted"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_bluebell",
+  "original_id": "bloomingnature:bluebell",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

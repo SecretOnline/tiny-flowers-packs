@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_myosotis",
+  "original_id": "bloomingnature:myosotis",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

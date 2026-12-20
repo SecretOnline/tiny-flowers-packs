@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_forsythia",
+  "original_id": "bloomingnature:forsythia",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

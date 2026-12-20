@@ -1,0 +1,10 @@
+{
+  "id": "bloomingnature:tiny_gladiolus",
+  "original_id": "bloomingnature:gladiolus",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

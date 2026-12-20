@@ -1,0 +1,7 @@
+{
+  "parent": "tiny_flowers:block/garden_double_2",
+  "textures": {
+    "flowerbed": "bloomingnature:block/tiny_mountain_snowbell",
+    "flowerbed_upper": "bloomingnature:block/tiny_mountain_snowbell_upper"
+  }
+}

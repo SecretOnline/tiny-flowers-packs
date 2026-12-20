@@ -1,0 +1,9 @@
+{
+  "id": "bloomingnature:tiny_anemone",
+  "item_model": "bloomingnature:item/tiny_anemone",
+  "model1": "bloomingnature:block/tiny_flowers/tiny_anemone_1",
+  "model2": "bloomingnature:block/tiny_flowers/tiny_anemone_2",
+  "model3": "bloomingnature:block/tiny_flowers/tiny_anemone_3",
+  "model4": "bloomingnature:block/tiny_flowers/tiny_anemone_4",
+  "model_potted": "bloomingnature:block/tiny_flowers/tiny_anemone_potted"
+}
