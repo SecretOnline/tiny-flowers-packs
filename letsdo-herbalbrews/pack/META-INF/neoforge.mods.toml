@@ -6,7 +6,7 @@ modId = "tiny_herbalbrews"
 version = "1.0.0"
 displayName = "Tiny Flowers for [Let's Do] HerbalBrews"
 logoFile="assets/tiny_herbalbrews/icon.png"
-authors = ""
+authors = "secret_online"
 description = '''Adds Tiny Flowers support to the [Let's Do] HerbalBrews mod.'''
 [[dependencies.tiny_herbalbrews]]
 modId = "neoforge"
