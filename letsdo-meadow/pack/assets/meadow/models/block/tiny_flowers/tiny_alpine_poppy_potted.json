@@ -1,0 +1,6 @@
+{
+  "parent": "tiny_flowers:block/garden_potted",
+  "textures": {
+    "flowerbed": "meadow:block/tiny_alpine_poppy"
+  }
+}

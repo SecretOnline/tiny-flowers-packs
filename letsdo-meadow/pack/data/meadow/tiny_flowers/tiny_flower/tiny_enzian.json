@@ -1,0 +1,10 @@
+{
+  "id": "meadow:tiny_enzian",
+  "original_id": "meadow:enzian",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "tiny_flowers:block/garden_double_4",
+  "textures": {
+    "flowerbed": "meadow:block/tiny_delphinium",
+    "flowerbed_upper": "meadow:block/tiny_delphinium_upper"
+  }
+}

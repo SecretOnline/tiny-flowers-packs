@@ -1,0 +1,10 @@
+{
+  "name": "Tiny Flowers for [Let's Do] Meadow",
+  "modrinth-id": "",
+  "curseforge-id": 0,
+  "discord-color": "#7aa455",
+  "test-mods": [
+    "tiny-flowers",
+    "lets-do-meadow"
+  ]
+}

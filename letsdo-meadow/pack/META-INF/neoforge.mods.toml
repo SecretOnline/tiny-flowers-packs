@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0"
+[[mods]]
+modId = "tiny_meadow"
+version = "1.0.0"
+displayName = "Tiny Flowers for [Let's Do] Meadow"
+logoFile="assets/tiny_meadow/icon.png"
+authors = ""
+description = '''Adds Tiny Flowers support to the [Let's Do] Meadow mod.'''
+[[dependencies.tiny_meadow]]
+modId = "neoforge"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_meadow]]
+modId = "minecraft"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_meadow]]
+modId = "tiny_flowers"
+type="required"
+versionRange = "[2.0.0,)"

@@ -1,0 +1,54 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "meadow:item/tiny_delphinium"
+        },
+        "when": "meadow:tiny_delphinium"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "meadow:item/tiny_alpine_poppy"
+        },
+        "when": "meadow:tiny_alpine_poppy"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "meadow:item/tiny_saxifrage"
+        },
+        "when": "meadow:tiny_saxifrage"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "meadow:item/tiny_enzian"
+        },
+        "when": "meadow:tiny_enzian"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "meadow:item/tiny_eriophorum"
+        },
+        "when": "meadow:tiny_eriophorum"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "meadow:item/tiny_fire_lily"
+        },
+        "when": "meadow:tiny_fire_lily"
+      }
+    ],
+    "property": "tiny_flowers:tiny_flower",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tiny_flowers:item/tiny_garden"
+    }
+  }
+}

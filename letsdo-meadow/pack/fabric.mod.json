@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "tiny_meadow",
+  "version": "1.0.0",
+  "name": "Tiny Flowers for [Let's Do] Meadow",
+  "description": "Adds Tiny Flowers support to the [Let's Do] Meadow mod.",
+  "authors": [
+    ""
+  ],
+  "license": "MPL-2.0",
+  "icon": "assets/tiny_meadow/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [],
+    "main": []
+  },
+  "depends": {
+    "tiny_flowers": ">=2.0.0"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "tiny_flowers"
+    }
+  }
+}

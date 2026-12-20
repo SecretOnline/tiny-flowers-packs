@@ -1,0 +1,10 @@
+{
+  "id": "meadow:tiny_eriophorum",
+  "original_id": "meadow:eriophorum",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

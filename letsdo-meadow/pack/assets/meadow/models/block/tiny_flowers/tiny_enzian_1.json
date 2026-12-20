@@ -1,0 +1,6 @@
+{
+  "parent": "tiny_flowers:block/garden_1",
+  "textures": {
+    "flowerbed": "meadow:block/tiny_enzian"
+  }
+}

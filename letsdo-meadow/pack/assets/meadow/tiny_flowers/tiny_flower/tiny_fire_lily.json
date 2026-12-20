@@ -1,0 +1,9 @@
+{
+  "id": "meadow:tiny_fire_lily",
+  "item_model": "meadow:item/tiny_fire_lily",
+  "model1": "meadow:block/tiny_flowers/tiny_fire_lily_1",
+  "model2": "meadow:block/tiny_flowers/tiny_fire_lily_2",
+  "model3": "meadow:block/tiny_flowers/tiny_fire_lily_3",
+  "model4": "meadow:block/tiny_flowers/tiny_fire_lily_4",
+  "model_potted": "meadow:block/tiny_flowers/tiny_fire_lily_potted"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "meadow:tiny_alpine_poppy",
+  "original_id": "meadow:alpine_poppy",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}

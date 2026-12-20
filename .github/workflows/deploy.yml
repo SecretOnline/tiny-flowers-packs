@@ -10,6 +10,7 @@ on:
         type: choice
         options:
           - biomesoplenty
+          - letsdo-meadow
           - windswept
       is-release:
         description: Publish release

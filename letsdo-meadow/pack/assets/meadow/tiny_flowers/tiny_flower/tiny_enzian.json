@@ -1,0 +1,9 @@
+{
+  "id": "meadow:tiny_enzian",
+  "item_model": "meadow:item/tiny_enzian",
+  "model1": "meadow:block/tiny_flowers/tiny_enzian_1",
+  "model2": "meadow:block/tiny_flowers/tiny_enzian_2",
+  "model3": "meadow:block/tiny_flowers/tiny_enzian_3",
+  "model4": "meadow:block/tiny_flowers/tiny_enzian_4",
+  "model_potted": "meadow:block/tiny_flowers/tiny_enzian_potted"
+}

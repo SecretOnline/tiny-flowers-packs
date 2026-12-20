@@ -1,0 +1,10 @@
+{
+  "id": "meadow:tiny_fire_lily",
+  "original_id": "meadow:fire_lily",
+  "suspicious_stew_effects": [
+    {
+      "id": "minecraft:instant_health",
+      "duration": 10
+    }
+  ]
+}
