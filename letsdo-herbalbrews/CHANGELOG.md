@@ -14,3 +14,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 <!-- ### Security -->
 
 ## Unreleased - DATE
+
+## v1.0.0 - 2026-12-23
+
+### Added
+
+- Tiny Lavender
+- Tiny Hibiscus
