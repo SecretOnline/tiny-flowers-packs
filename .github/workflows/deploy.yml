@@ -10,6 +10,7 @@ on:
         type: choice
         options:
           - biomesoplenty
+          - letsdo-bloomingnature
           - letsdo-meadow
           - letsdo-herbalbrews
           - windswept
