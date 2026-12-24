@@ -1,0 +1,75 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_carnation"
+        },
+        "when": "wilderwild:tiny_carnation"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_marigold"
+        },
+        "when": "wilderwild:tiny_marigold"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_seeding_dandelion"
+        },
+        "when": "wilderwild:tiny_seeding_dandelion"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_pasqueflower"
+        },
+        "when": "wilderwild:tiny_pasqueflower"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_red_hibiscus"
+        },
+        "when": "wilderwild:tiny_red_hibiscus"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_yellow_hibiscus"
+        },
+        "when": "wilderwild:tiny_yellow_hibiscus"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_white_hibiscus"
+        },
+        "when": "wilderwild:tiny_white_hibiscus"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_pink_hibiscus"
+        },
+        "when": "wilderwild:tiny_pink_hibiscus"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "wilderwild:item/tiny_purple_hibiscus"
+        },
+        "when": "wilderwild:tiny_purple_hibiscus"
+      }
+    ],
+    "property": "tiny_flowers:tiny_flower",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tiny_flowers:item/tiny_garden"
+    }
+  }
+}

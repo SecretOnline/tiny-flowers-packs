@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flowerbed_1",
+  "textures": {
+    "flowerbed": "wilderwild:block/phlox",
+    "stem": "wilderwild:block/phlox_stem",
+    "particle": "wilderwild:block/phlox"
+  }
+}

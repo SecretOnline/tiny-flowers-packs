@@ -1,0 +1,9 @@
+{
+  "id": "wilderwild:tiny_marigold",
+  "item_model": "wilderwild:item/tiny_marigold",
+  "model1": "wilderwild:block/tiny_flowers/tiny_marigold_1",
+  "model2": "wilderwild:block/tiny_flowers/tiny_marigold_2",
+  "model3": "wilderwild:block/tiny_flowers/tiny_marigold_3",
+  "model4": "wilderwild:block/tiny_flowers/tiny_marigold_4",
+  "model_potted": "wilderwild:block/tiny_flowers/tiny_marigold_potted"
+}

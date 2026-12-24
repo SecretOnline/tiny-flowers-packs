@@ -1,0 +1,9 @@
+{
+  "id": "wilderwild:clovers",
+  "item_model": "wilderwild:item/clovers",
+  "model1": "wilderwild:block/tiny_flowers/clovers_1",
+  "model2": "wilderwild:block/tiny_flowers/clovers_2",
+  "model3": "wilderwild:block/tiny_flowers/clovers_3",
+  "model4": "wilderwild:block/tiny_flowers/clovers_4",
+  "model_potted": "wilderwild:block/tiny_flowers/clovers_potted"
+}

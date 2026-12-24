@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0"
+[[mods]]
+modId = "tiny_wilderwild"
+version = "1.0.0"
+displayName = "Tiny Flowers for Wilder Wild"
+logoFile="assets/tiny_wilderwild/icon.png"
+authors = ""
+description = '''Adds Tiny Flowers support to the Wilder Wild mod.'''
+[[dependencies.tiny_wilderwild]]
+modId = "neoforge"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_wilderwild]]
+modId = "minecraft"
+type="required"
+versionRange = "*"
+[[dependencies.tiny_wilderwild]]
+modId = "tiny_flowers"
+type="required"
+versionRange = "[2.2.0,)"

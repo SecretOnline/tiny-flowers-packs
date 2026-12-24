@@ -1,0 +1,6 @@
+{
+  "parent": "tiny_flowers:block/garden_leaf_litter_untinted_2",
+  "textures": {
+    "flowerbed": "wilderwild:block/yellow_maple_leaf_litter"
+  }
+}

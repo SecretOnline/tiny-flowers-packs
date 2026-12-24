@@ -1,0 +1,9 @@
+{
+  "id": "wilderwild:tiny_pasqueflower",
+  "item_model": "wilderwild:item/tiny_pasqueflower",
+  "model1": "wilderwild:block/tiny_flowers/tiny_pasqueflower_1",
+  "model2": "wilderwild:block/tiny_flowers/tiny_pasqueflower_2",
+  "model3": "wilderwild:block/tiny_flowers/tiny_pasqueflower_3",
+  "model4": "wilderwild:block/tiny_flowers/tiny_pasqueflower_4",
+  "model_potted": "wilderwild:block/tiny_flowers/tiny_pasqueflower_potted"
+}

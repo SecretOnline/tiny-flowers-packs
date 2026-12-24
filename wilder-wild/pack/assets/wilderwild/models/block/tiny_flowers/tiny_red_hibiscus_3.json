@@ -1,0 +1,6 @@
+{
+  "parent": "tiny_flowers:block/garden_3",
+  "textures": {
+    "flowerbed": "wilderwild:block/tiny_red_hibiscus"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tiny Flowers for Wilder Wild",
+  "modrinth-id": "e2tMJ6WF",
+  "curseforge-id": 1899531,
+  "discord-color": "#69985d",
+  "test-mods": [
+    "tiny-flowers",
+    "wilder-wild"
+  ]
+}

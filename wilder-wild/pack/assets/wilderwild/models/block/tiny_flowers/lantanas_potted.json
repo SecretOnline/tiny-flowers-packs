@@ -1,0 +1,8 @@
+{
+  "parent": "tiny_flowers:block/garden_potted",
+  "textures": {
+    "flowerbed": "wilderwild:block/lantanas",
+    "stem": "wilderwild:block/lantanas_stem",
+    "particle": "wilderwild:block/lantanas"
+  }
+}

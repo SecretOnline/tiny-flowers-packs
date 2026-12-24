@@ -1,0 +1,9 @@
+{
+  "id": "wilderwild:lantanas",
+  "item_model": "wilderwild:item/lantanas",
+  "model1": "wilderwild:block/tiny_flowers/lantanas_1",
+  "model2": "wilderwild:block/tiny_flowers/lantanas_2",
+  "model3": "wilderwild:block/tiny_flowers/lantanas_3",
+  "model4": "wilderwild:block/tiny_flowers/lantanas_4",
+  "model_potted": "wilderwild:block/tiny_flowers/lantanas_potted"
+}

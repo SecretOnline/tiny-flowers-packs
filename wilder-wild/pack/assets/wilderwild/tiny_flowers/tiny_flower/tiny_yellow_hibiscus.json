@@ -1,0 +1,9 @@
+{
+  "id": "wilderwild:tiny_yellow_hibiscus",
+  "item_model": "wilderwild:item/tiny_yellow_hibiscus",
+  "model1": "wilderwild:block/tiny_flowers/tiny_yellow_hibiscus_1",
+  "model2": "wilderwild:block/tiny_flowers/tiny_yellow_hibiscus_2",
+  "model3": "wilderwild:block/tiny_flowers/tiny_yellow_hibiscus_3",
+  "model4": "wilderwild:block/tiny_flowers/tiny_yellow_hibiscus_4",
+  "model_potted": "wilderwild:block/tiny_flowers/tiny_yellow_hibiscus_potted"
+}

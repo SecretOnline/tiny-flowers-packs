@@ -1,0 +1,8 @@
+{
+  "id": "wilderwild:palm_frond_litter",
+  "item_model": "wilderwild:item/palm_frond_litter",
+  "model1": "wilderwild:block/tiny_flowers/palm_frond_litter_1",
+  "model2": "wilderwild:block/tiny_flowers/palm_frond_litter_2",
+  "model3": "wilderwild:block/tiny_flowers/palm_frond_litter_3",
+  "model4": "wilderwild:block/tiny_flowers/palm_frond_litter_4"
+}

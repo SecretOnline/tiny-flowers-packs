@@ -1,0 +1,9 @@
+{
+  "id": "wilderwild:phlox",
+  "item_model": "wilderwild:item/phlox",
+  "model1": "wilderwild:block/tiny_flowers/phlox_1",
+  "model2": "wilderwild:block/tiny_flowers/phlox_2",
+  "model3": "wilderwild:block/tiny_flowers/phlox_3",
+  "model4": "wilderwild:block/tiny_flowers/phlox_4",
+  "model_potted": "wilderwild:block/tiny_flowers/phlox_potted"
+}
