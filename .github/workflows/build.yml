@@ -85,7 +85,7 @@ jobs:
         project: ${{ fromJSON(needs.projects.outputs.projects) }}
     permissions:
       contents: read
-    uses: SecretOnline/minecraft-actions/.github/workflows/pack-build.yml@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+    uses: SecretOnline/minecraft-actions/.github/workflows/pack-build.yml@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
     with:
       directory: ${{ matrix.project.directory }}
       check-pack: false
@@ -125,7 +125,7 @@ jobs:
           distribution: zulu
 
       - name: Setup server
-        uses: SecretOnline/minecraft-actions/setup-mc-server@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        uses: SecretOnline/minecraft-actions/setup-mc-server@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
         with:
           server-directory: server
           minecraft-version: ${{ matrix.test.minecraft-version }}
@@ -133,7 +133,7 @@ jobs:
           accept-eula: true
 
       - name: Setup client
-        uses: SecretOnline/minecraft-actions/setup-mc-client@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        uses: SecretOnline/minecraft-actions/setup-mc-client@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
         with:
           client-directory: client
           minecraft-version: ${{ matrix.test.minecraft-version }}
@@ -146,7 +146,7 @@ jobs:
           path: mods
 
       - name: Install test mods
-        uses: SecretOnline/minecraft-actions/install-modrinth-mods@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        uses: SecretOnline/minecraft-actions/install-modrinth-mods@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
         with:
           mods: ${{ matrix.test.test-mods }}
           minecraft-version: ${{ matrix.test.minecraft-version }}
@@ -162,14 +162,14 @@ jobs:
           cp mods/*.jar client/mods/
 
       - name: Run server
-        uses: SecretOnline/minecraft-actions/run-mc-server@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        uses: SecretOnline/minecraft-actions/run-mc-server@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
         with:
           server-directory: server
           log-file: server/server.log
 
       - name: Run client
         id: run-client
-        uses: SecretOnline/minecraft-actions/run-mc-client@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        uses: SecretOnline/minecraft-actions/run-mc-client@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
         with:
           client-directory: client
           log-file: client/client.log
@@ -181,7 +181,7 @@ jobs:
         run: sleep 10
 
       - name: Screenshot client
-        uses: SecretOnline/minecraft-actions/screenshot-mc-client@a8e15eff2fe6ffb869ac631aca684b4290dd44f4 # v2.10.0
+        uses: SecretOnline/minecraft-actions/screenshot-mc-client@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
         with:
           display: ${{ steps.run-client.outputs.display }}
           xauthority: ${{ steps.run-client.outputs.xauthority }}
